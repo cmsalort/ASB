@@ -1,0 +1,12 @@
+True label,P1_win_screen,P2_win_screen,character_select,controller_setup,gameplay,main_menu,other,rule_selection,smash_menu,stage_selection,vs_screen
+P1_win_screen,51,0,0,0,1,0,0,0,0,0,1
+P2_win_screen,6,48,0,0,1,0,0,0,0,0,0
+character_select,0,0,115,0,0,0,0,0,0,0,0
+controller_setup,0,0,0,67,0,0,0,0,0,0,0
+gameplay,0,0,0,0,230,0,0,0,0,0,0
+main_menu,0,0,0,0,0,74,0,0,0,0,0
+other,0,0,0,0,0,0,44,0,0,0,0
+rule_selection,0,0,0,0,0,0,0,89,0,0,0
+smash_menu,0,0,0,0,0,0,0,0,129,0,0
+stage_selection,0,0,0,0,0,0,3,0,0,110,0
+vs_screen,0,0,0,0,0,0,0,0,0,0,49

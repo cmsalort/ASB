@@ -1,0 +1,13 @@
+true_class,predicted_class,count
+P1_win_screen,gameplay,9
+P1_win_screen,vs_screen,7
+P2_win_screen,gameplay,7
+P2_win_screen,P1_win_screen,4
+gameplay,P2_win_screen,4
+gameplay,smash_menu,3
+stage_selection,other,3
+P1_win_screen,P2_win_screen,2
+P1_win_screen,other,1
+gameplay,P1_win_screen,1
+gameplay,character_select,1
+vs_screen,P2_win_screen,1
